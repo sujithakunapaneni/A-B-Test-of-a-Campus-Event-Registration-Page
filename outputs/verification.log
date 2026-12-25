@@ -1,0 +1,17 @@
+PROJECT VERIFICATION LOG
+Python: 3.13.5
+Rows: 400
+Version A eligible/completions: 200/100
+Version B eligible/completions: 200/126
+
+[PASS] CSV exists and has visitor-level rows
+[PASS] At least 100 eligible visitors in Version A
+[PASS] At least 100 eligible visitors in Version B
+[PASS] Completion values are binary
+[PASS] Visitor IDs are unique
+[PASS] Both independent groups are present
+[PASS] Analysis script executes successfully
+[PASS] Recorded analysis output exists
+[PASS] Report and README exist
+
+Overall: PASS

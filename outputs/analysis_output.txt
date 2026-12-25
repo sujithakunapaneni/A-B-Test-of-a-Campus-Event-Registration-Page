@@ -1,0 +1,16 @@
+REGISTRATION FORM A/B EXPERIMENT — ANALYSIS OUTPUT
+Dataset: experiment.csv (synthetic independent groups)
+
+Version A: 100/200 completions = 50.00%
+Version B: 126/200 completions = 63.00%
+Absolute improvement (B - A): 13.00 percentage points
+Relative improvement vs A: 26.00%
+Two-proportion z statistic: 2.6223
+Two-sided p-value: 0.008735
+Significance threshold (alpha): 0.05
+Statistical interpretation: Statistically significant difference at the 5% level.
+Higher observed completion rate: Version B
+
+Caution: Synthetic data demonstrates the analysis workflow only.
+A statistically significant result does not establish causation or guarantee
+that the same effect will occur with real visitors.
